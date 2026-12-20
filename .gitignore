@@ -1,0 +1,8 @@
+client/node_modules/
+server/bin/
+server/obj/
+server/wwwroot/
+server/*.db
+server/*.db-shm
+server/*.db-wal
+.env
